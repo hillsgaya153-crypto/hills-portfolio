@@ -43,8 +43,11 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--red);outline-offset
 @media (min-width:900px) and (min-aspect-ratio:1/1){
   .photo img{position:absolute;top:0;right:0;width:auto;max-width:72%;aspect-ratio:812/792;-webkit-mask-image:linear-gradient(to right,transparent,#000 38%);mask-image:linear-gradient(to right,transparent,#000 38%)}
 }
-.tagline{position:absolute;left:max(5vw,16px);right:max(5vw,16px);bottom:96px;margin:0;font:500 clamp(40px,10vw,56px)/1.05 Caveat,cursive;color:#fff;opacity:var(--po,1);text-shadow:0 2px 16px #000c;pointer-events:none}
+.tagline{position:absolute;left:max(5vw,16px);right:max(5vw,16px);bottom:112px;margin:0;font:500 clamp(40px,10vw,56px)/1.05 Caveat,cursive;color:#fff;opacity:var(--po,1);text-shadow:0 2px 16px #000c;pointer-events:none}
+.tagline p{margin:0;max-width:none}
 .tagline span{color:var(--red)}
+.tagline small{display:block;max-width:34ch;margin-top:12px;font:400 15px/1.5 Inter,sans-serif;color:#e5e5e5}
+@media (min-width:900px) and (min-aspect-ratio:1/1){.tagline small{font-size:17px;transform:rotate(3deg);transform-origin:0 0}}
 @media (min-width:900px) and (min-aspect-ratio:1/1){
   .tagline{top:50%;bottom:auto;right:auto;max-width:30%;transform:translateY(-50%) rotate(-3deg);font-size:clamp(48px,4.6vw,76px)}
 }
@@ -177,7 +180,7 @@ footer{color:var(--soft);padding:26px max(5vw,16px);font-size:14px;border-top:1p
 <header class="intro" id="top">
   <div class="stage">
     <div class="photo"><img src="photo.jpg" width="812" height="792" alt="Hills Gaya"></div>
-    <p class="tagline">A master at his work <span aria-hidden="true">&rarr;</span></p>
+    <div class="tagline"><p>Head down. Building. <span aria-hidden="true">&rarr;</span></p><small>I'm Hills, a developer in Nairobi. I take the customer's call, then I build the fix.</small></div>
     <div class="hint" aria-hidden="true">Scroll<span></span></div>
     <div class="hero-text"><div class="wrap"><div class="in-wrap">
       <div class="role" style="--k:0">Full-stack web developer · Nairobi</div>
