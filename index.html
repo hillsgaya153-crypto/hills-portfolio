@@ -8,7 +8,7 @@
 <meta name="claude:search" content="A one-page web developer portfolio that opens on a full-screen colour photo of the developer, which fades to black as you scroll while the headline rises in. It has a featured case study of a staff leave management system, whose drawing of a team calendar acts out one leave request being approved as you scroll, and an Apps section: a list of projects with black-and-white icons, each opening a detail view with a drawing, facts and links. The projects are a leave system, an email security checker, a loan assistant chat bot and an earlier leave system. Calm, editorial and always dark: white serif headlines on black with a red accent and a red scroll progress bar.">
 <script>document.documentElement.classList.add('js')</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Inter:wght@400;500;600&family=Caveat:wght@500&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:dark;
   --bg:#0a0a0a;--ink:#f5f5f5;--soft:#a3a3a3;--panel:#141414;--panel2:#1a1a1a;--line:#262626;--line2:#333;
@@ -42,6 +42,11 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--red);outline-offset
 .photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 22%}
 @media (min-width:900px) and (min-aspect-ratio:1/1){
   .photo img{position:absolute;top:0;right:0;width:auto;max-width:72%;aspect-ratio:812/792;-webkit-mask-image:linear-gradient(to right,transparent,#000 38%);mask-image:linear-gradient(to right,transparent,#000 38%)}
+}
+.tagline{position:absolute;left:max(5vw,16px);right:max(5vw,16px);bottom:96px;margin:0;font:500 clamp(40px,10vw,56px)/1.05 Caveat,cursive;color:#fff;opacity:var(--po,1);text-shadow:0 2px 16px #000c;pointer-events:none}
+.tagline span{color:var(--red)}
+@media (min-width:900px) and (min-aspect-ratio:1/1){
+  .tagline{top:50%;bottom:auto;right:auto;max-width:30%;transform:translateY(-50%) rotate(-3deg);font-size:clamp(48px,4.6vw,76px)}
 }
 .hint{position:absolute;left:50%;bottom:28px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:6px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#fff;opacity:var(--ho,1);text-shadow:0 1px 10px #000a;pointer-events:none}
 .hint span{display:block;width:1px;height:34px;background:linear-gradient(#fff,transparent);animation:bob 1.8s ease-in-out infinite}
@@ -155,12 +160,14 @@ footer{color:var(--soft);padding:26px max(5vw,16px);font-size:14px;border-top:1p
   .stage{position:relative;height:auto;overflow:visible}
   .photo{position:relative;height:100vh;height:100svh;opacity:1;transform:none}
   .hint{display:none}
+  .tagline{bottom:auto;top:calc(100vh - 170px);top:calc(100svh - 170px)}
   .hero-text{position:relative;inset:auto;padding-block:clamp(64px,9vw,120px)}
   .hero-text .in-wrap>*{opacity:1;transform:none}
   nav a{opacity:1}
   .js .reveal{opacity:1;transform:none;transition:none}
   .js #story *{transition:none!important}
 }
+@media (prefers-reduced-motion:reduce) and (min-width:900px) and (min-aspect-ratio:1/1){.tagline{top:50vh}}
 </style>
 </head>
 <body>
@@ -170,6 +177,7 @@ footer{color:var(--soft);padding:26px max(5vw,16px);font-size:14px;border-top:1p
 <header class="intro" id="top">
   <div class="stage">
     <div class="photo"><img src="photo.jpg" width="812" height="792" alt="Hills Gaya"></div>
+    <p class="tagline">A master at his work <span aria-hidden="true">&rarr;</span></p>
     <div class="hint" aria-hidden="true">Scroll<span></span></div>
     <div class="hero-text"><div class="wrap"><div class="in-wrap">
       <div class="role" style="--k:0">Full-stack web developer · Nairobi</div>
